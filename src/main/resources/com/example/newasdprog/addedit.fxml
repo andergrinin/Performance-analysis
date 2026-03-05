@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.text.Font?>
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/11.0.2" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.newasdprog.AddEditController">
+    <children>
+        <Button layoutX="136.0" layoutY="341.0" mnemonicParsing="false" onAction="#onOk" prefHeight="35.0" prefWidth="137.0" text="OK" />
+        <Button layoutX="337.0" layoutY="341.0" mnemonicParsing="false" onAction="#onCancel" prefHeight="35.0" prefWidth="137.0" text="Cancel" />
+        <Label layoutX="171.0" layoutY="38.0" text="Ім'я">
+            <font>
+                <Font name="System Bold" size="16.0" />
+            </font>
+        </Label>
+        <TextField layoutX="224.0" layoutY="32.0" fx:id="Name">
+            <font>
+                <Font size="16.0" />
+            </font>
+        </TextField>
+        <Label layoutX="110.0" layoutY="85.0" text="Математика">
+            <font>
+                <Font name="System Bold" size="16.0" />
+            </font>
+        </Label>
+        <TextField layoutX="224.0" layoutY="80.0" fx:id="Math">
+            <font>
+                <Font size="16.0" />
+            </font>
+        </TextField>
+        <Label layoutX="75.0" layoutY="135.0" text="Українська мова">
+            <font>
+                <Font name="System Bold" size="16.0" />
+            </font>
+        </Label>
+        <TextField layoutX="224.0" layoutY="130.0" fx:id="Ukr">
+            <font>
+                <Font size="16.0" />
+            </font>
+        </TextField>
+        <Label layoutX="152.0" layoutY="185.0" text="Історія">
+            <font>
+                <Font name="System Bold" size="16.0" />
+            </font>
+        </Label>
+        <TextField layoutX="224.0" layoutY="180.0" fx:id="Hist">
+            <font>
+                <Font size="16.0" />
+            </font>
+        </TextField>
+        <Label layoutX="75.0" layoutY="235.0" text="Англійська мова">
+            <font>
+                <Font name="System Bold" size="16.0" />
+            </font>
+        </Label>
+        <TextField layoutX="224.0" layoutY="230.0" fx:id="Engl">
+            <font>
+                <Font size="16.0" />
+            </font>
+        </TextField>
+    </children>
+</Pane>
